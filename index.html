@@ -9,122 +9,147 @@
 <meta property="og:description" content="I build and fix websites businesses rely on: WordPress, custom portals, CRM, AI integration and PDF automation.">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='%232dd4bf' text-anchor='middle'%3EWA%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317120e'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='%23e6b06a' text-anchor='middle'%3EWA%3C/text%3E%3C/svg%3E">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Waqas Ali Ahmad","jobTitle":"Software Engineer","url":"https://wakas-ahmad.github.io/portfolio/","sameAs":["https://github.com/wakas-ahmad"],"knowsAbout":["WordPress development and bug fixing","Laravel","Django","Custom web portals","CRM software","AI and LLM integration","PDF generation and document automation"]}
 </script>
 <style>
 :root{
-  --ink:#0b1220; --ink2:#111c33; --paper:#f7f9fc; --card:#ffffff;
-  --text:#1c2739; --muted:#5b6b82; --line:#e3e9f2;
-  --teal:#0d9488; --teal2:#2dd4bf; --blue:#2563eb; --amber:#f59e0b;
-  --radius:16px; --shadow:0 10px 30px rgba(11,18,32,.08);
+  --bg:#17120e; --bg2:#1f1811; --panel:rgba(255,243,224,.05); --panel2:rgba(255,243,224,.08);
+  --ink:#f7efe0; --text:#ede0cb; --muted:#c2ad8f; --line:rgba(232,207,170,.16);
+  --clay:#cf7a45; --clay2:#e09a5f; --amber:#e6b06a; --sand:#dcc7a3; --sage:#a3b184;
+  --radius:20px; --shadow:0 18px 44px rgba(0,0,0,.42), inset 0 1px 0 rgba(255,244,220,.10);
   --max:1120px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--text);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:var(--blue);text-decoration:none}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--text);line-height:1.62;-webkit-font-smoothing:antialiased;background:
+  radial-gradient(980px 520px at 88% -6%,rgba(207,122,69,.26),transparent 62%),
+  radial-gradient(820px 520px at -12% 22%,rgba(163,177,132,.16),transparent 60%),
+  radial-gradient(900px 600px at 50% 115%,rgba(230,176,106,.14),transparent 62%),
+  linear-gradient(165deg,#1a140f 0%,#17120e 46%,#120e0a 100%);
+  background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:
+  linear-gradient(rgba(232,207,170,.035) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(232,207,170,.035) 1px,transparent 1px);
+  background-size:56px 56px;mask-image:radial-gradient(900px 560px at 50% 0%,#000 30%,transparent 78%)}
+::selection{background:rgba(207,122,69,.5);color:#fff7e8}
+a{color:var(--amber);text-decoration:none}
 a:hover{text-decoration:underline}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
-section{padding:72px 0}
-h1,h2,h3{line-height:1.2;color:var(--ink)}
-h2{font-size:clamp(1.6rem,3.4vw,2.2rem);margin-bottom:10px}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px;position:relative;z-index:1}
+section{padding:78px 0;position:relative}
+h1,h2,h3{line-height:1.16;color:var(--ink);letter-spacing:-.02em}
+h2{font-size:clamp(1.65rem,3.4vw,2.3rem);margin-bottom:10px;font-weight:750}
 .lead{color:var(--muted);max-width:680px;font-size:1.05rem}
-.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
-/* nav */
-nav{position:sticky;top:0;z-index:50;background:rgba(11,18,32,.92);backdrop-filter:blur(8px)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
-.brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;font-size:1.02rem}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.76rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--sand);margin-bottom:14px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:var(--panel);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--clay2);box-shadow:0 0 10px rgba(224,154,95,.9)}
+nav{position:sticky;top:0;z-index:50;background:rgba(23,18,14,.68);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:700;font-size:1.02rem;letter-spacing:-.01em}
 .brand:hover{text-decoration:none}
-.mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--teal),var(--blue));display:grid;place-items:center;font-size:.85rem;font-weight:800;color:#fff}
+.mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--amber),var(--clay));display:grid;place-items:center;font-size:.85rem;font-weight:800;color:#2a1503;box-shadow:0 6px 16px rgba(207,122,69,.4),inset 0 1px 0 rgba(255,255,255,.35)}
 .navlinks{display:flex;gap:22px;align-items:center}
-.navlinks a{color:#cbd5e1;font-size:.95rem}
-.navlinks a:hover{color:#fff;text-decoration:none}
-.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:700;font-size:.98rem;border:2px solid transparent;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease}
+.navlinks a{color:var(--muted);font-size:.95rem}
+.navlinks a:hover{color:var(--ink);text-decoration:none}
+.navlinks a.btn-primary{color:#2a1503}
+.navlinks a.btn-primary:hover{color:#2a1503}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:700;font-size:.98rem;border:1px solid transparent;cursor:pointer;transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease,background .16s ease}
 .btn:hover{transform:translateY(-1px);text-decoration:none}
-.btn-primary{background:linear-gradient(135deg,var(--teal),var(--blue));color:#fff;box-shadow:0 8px 20px rgba(13,148,136,.35)}
-.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
-.btn-ghost:hover{border-color:#fff}
-.btn-dark{background:var(--ink);color:#fff}
+.btn-primary{background:linear-gradient(135deg,var(--amber),var(--clay));color:#2a1503;box-shadow:0 10px 24px rgba(207,122,69,.38),inset 0 1px 0 rgba(255,255,255,.4)}
+.btn-primary:hover{box-shadow:0 14px 30px rgba(207,122,69,.5),inset 0 1px 0 rgba(255,255,255,.4)}
+.btn-ghost{background:var(--panel);color:var(--ink);border-color:var(--line);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.btn-ghost:hover{border-color:rgba(230,176,106,.55)}
+.btn-dark{background:linear-gradient(135deg,var(--amber),var(--clay));color:#2a1503}
 .btn-sm{padding:9px 18px;font-size:.9rem}
-.burger{display:none;background:none;border:none;color:#fff;font-size:1.5rem;cursor:pointer}
-/* hero */
-.hero{background:radial-gradient(900px 480px at 85% -10%,rgba(45,212,191,.28),transparent 60%),radial-gradient(700px 420px at -10% 110%,rgba(37,99,235,.35),transparent 60%),linear-gradient(160deg,var(--ink) 0%,var(--ink2) 100%);color:#e2e8f0;padding:84px 0 72px}
-.hero h1{color:#fff;font-size:clamp(2.1rem,5.2vw,3.4rem);max-width:820px;margin-bottom:18px}
-.hero h1 .hl{background:linear-gradient(90deg,var(--teal2),#93c5fd);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p.sub{font-size:clamp(1.02rem,2vw,1.2rem);color:#b6c2d6;max-width:720px;margin-bottom:28px}
-.hero .cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:34px}
+.burger{display:none;background:none;border:none;color:var(--ink);font-size:1.5rem;cursor:pointer}
+.hero{padding:92px 0 78px}
+.hero h1{font-size:clamp(2.2rem,5.4vw,3.6rem);max-width:840px;margin-bottom:18px;font-weight:800}
+.hero h1 .hl{background:linear-gradient(92deg,var(--sand),var(--amber) 45%,var(--clay2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.sub{font-size:clamp(1.02rem,2vw,1.2rem);color:var(--muted);max-width:720px;margin-bottom:30px}
+.hero .cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:36px}
 .chips{display:flex;gap:10px;flex-wrap:wrap}
-.chip{border:1px solid rgba(255,255,255,.22);color:#dbe7f5;padding:7px 14px;border-radius:999px;font-size:.86rem;background:rgba(255,255,255,.05)}
-.chip b{color:#fff}
+.chip{border:1px solid var(--line);color:var(--text);padding:7px 14px;border-radius:999px;font-size:.86rem;background:var(--panel);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.chip b{color:var(--amber)}
 .hero-grid{display:grid;grid-template-columns:1.5fr .9fr;gap:44px;align-items:center}
-.proof{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:22px}
-.proof h3{color:#fff;font-size:1rem;margin-bottom:14px}
-.proof li{list-style:none;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.09);font-size:.95rem;color:#c9d6ea;display:flex;gap:10px}
+.proof{background:linear-gradient(160deg,rgba(255,243,224,.09),rgba(255,243,224,.03));border:1px solid var(--line);border-radius:var(--radius);padding:24px;backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);box-shadow:var(--shadow)}
+.proof h3{font-size:1rem;margin-bottom:14px}
+.proof li{list-style:none;padding:10px 0;border-bottom:1px solid rgba(232,207,170,.1);font-size:.95rem;color:var(--text);display:flex;gap:10px}
 .proof li:last-child{border-bottom:none}
-.proof .tick{color:var(--teal2);font-weight:800}
-/* cards & grids */
+.proof .tick{color:var(--sage);font-weight:800}
 .grid{display:grid;gap:20px}
 .grid-3{grid-template-columns:repeat(3,1fr)}
 .grid-2{grid-template-columns:repeat(2,1fr)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+.card{background:linear-gradient(160deg,rgba(255,243,224,.075),rgba(255,243,224,.028));border:1px solid var(--line);border-radius:var(--radius);padding:26px;backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);box-shadow:var(--shadow);transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-4px);border-color:rgba(230,176,106,.42);box-shadow:0 22px 50px rgba(0,0,0,.48),0 0 0 1px rgba(230,176,106,.08),inset 0 1px 0 rgba(255,244,220,.12)}
 .card h3{font-size:1.12rem;margin-bottom:8px}
 .card p{color:var(--muted);font-size:.97rem}
-.icon{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,rgba(13,148,136,.14),rgba(37,99,235,.14));display:grid;place-items:center;margin-bottom:14px;color:var(--teal)}
+.icon{width:44px;height:44px;border-radius:13px;background:linear-gradient(135deg,rgba(207,122,69,.22),rgba(163,177,132,.16));border:1px solid rgba(232,207,170,.18);display:grid;place-items:center;margin-bottom:14px;color:var(--amber)}
 .icon svg{width:22px;height:22px}
 .card ul{margin:12px 0 0 18px;color:var(--muted);font-size:.93rem}
 .card ul li{margin:4px 0}
 .tagrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
-.tag{font-size:.76rem;font-weight:700;color:var(--teal);background:rgba(13,148,136,.1);padding:4px 10px;border-radius:999px}
-.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-/* work */
+.tag{font-size:.76rem;font-weight:700;color:#cfdcb2;background:rgba(163,177,132,.14);border:1px solid rgba(163,177,132,.24);padding:4px 10px;border-radius:999px}
+.alt{background:rgba(255,243,224,.022);border-top:1px solid rgba(232,207,170,.09);border-bottom:1px solid rgba(232,207,170,.09)}
 .work-card{display:flex;flex-direction:column;gap:6px}
 .work-head{display:flex;align-items:center;gap:14px}
-.mono{width:46px;height:46px;border-radius:12px;flex:0 0 auto;display:grid;place-items:center;font-weight:800;color:#fff;font-size:1rem}
-.m1{background:linear-gradient(135deg,#0d9488,#2563eb)} .m2{background:linear-gradient(135deg,#16a34a,#0d9488)}
-.m3{background:linear-gradient(135deg,#7c3aed,#2563eb)} .m4{background:linear-gradient(135deg,#d97706,#dc2626)}
-.m5{background:linear-gradient(135deg,#0891b2,#0d9488)} .m6{background:linear-gradient(135deg,#db2777,#7c3aed)}
-.m7{background:linear-gradient(135deg,#334155,#0f766e)}
+.mono{width:46px;height:46px;border-radius:13px;flex:0 0 auto;display:grid;place-items:center;font-weight:800;color:#2a1503;font-size:1rem;background:linear-gradient(135deg,var(--amber),var(--clay))}
+.m1,.m2,.m3,.m4,.m5,.m6,.m7{background:linear-gradient(135deg,var(--amber),var(--clay))}
 .domain{font-size:.86rem;color:var(--muted);word-break:break-all}
 .visit{margin-top:auto;padding-top:12px;font-weight:700;font-size:.93rem}
-/* timeline */
+.shot{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:-6px -6px 14px;background:#241a12;box-shadow:0 10px 26px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,244,220,.08)}
+.shot-bar{display:flex;align-items:center;gap:6px;background:rgba(255,243,224,.05);padding:8px 10px;border-bottom:1px solid var(--line)}
+.shot-bar .dot{width:9px;height:9px;border-radius:50%;background:rgba(220,199,163,.4);flex:0 0 auto}
+.shot-bar .url{margin-left:6px;background:rgba(0,0,0,.28);border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:.72rem;color:var(--sand);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.shot img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top center;cursor:zoom-in;background:#2a1e13}
+.shot-placeholder{aspect-ratio:16/10;display:grid;place-items:center;text-align:center;padding:18px;color:#fff3df;background:linear-gradient(135deg,#a05a2c,#7d8c5e)}
+.shot-placeholder b{display:block;font-size:1rem;margin-bottom:4px}
+.shot-placeholder span{font-size:.85rem;opacity:.92}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:14px}
+.btn-live{background:linear-gradient(135deg,var(--amber),var(--clay));color:#2a1503;padding:9px 16px;font-size:.9rem;box-shadow:0 8px 20px rgba(207,122,69,.34),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn-shot{background:var(--panel);color:var(--ink);border-color:var(--line);padding:9px 16px;font-size:.9rem;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.btn-shot:hover{border-color:rgba(230,176,106,.55);color:var(--amber)}
+.lightbox{position:fixed;inset:0;background:rgba(10,7,4,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);display:none;place-items:center;z-index:100;padding:18px}
+.lightbox.open{display:grid}
+.lb-inner{max-width:1000px;width:100%;background:linear-gradient(160deg,rgba(255,243,224,.09),rgba(255,243,224,.03));border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.55)}
+.lb-inner img{display:block;width:100%;max-height:72vh;object-fit:contain;background:#fff}
+.lb-foot{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 16px;flex-wrap:wrap}
+.lb-foot b{color:var(--ink)}
+.lb-close{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:700;cursor:pointer}
 .timeline{display:grid;gap:0;max-width:820px}
-.tl{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}
+.tl{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:22px 0;border-bottom:1px solid rgba(232,207,170,.1)}
 .tl:last-child{border-bottom:none}
-.tl .when{font-weight:800;color:var(--teal);font-size:.95rem}
+.tl .when{font-weight:800;color:var(--clay2);font-size:.95rem}
 .tl h3{font-size:1.05rem;margin-bottom:4px}
 .tl p{color:var(--muted);font-size:.96rem}
-/* steps */
-.step-num{width:38px;height:38px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:800;margin-bottom:12px}
-/* faq */
-details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px}
+.step-num{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--amber),var(--clay));color:#2a1503;display:grid;place-items:center;font-weight:800;margin-bottom:12px;box-shadow:0 8px 18px rgba(207,122,69,.35)}
+details{background:linear-gradient(160deg,rgba(255,243,224,.07),rgba(255,243,224,.025));border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:12px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 summary{font-weight:700;cursor:pointer;color:var(--ink)}
 details p{color:var(--muted);margin-top:8px;font-size:.96rem}
-/* contact */
-.contact{background:radial-gradient(700px 380px at 90% 0%,rgba(45,212,191,.25),transparent 60%),linear-gradient(160deg,var(--ink),var(--ink2));color:#dbe7f5;border-radius:24px;padding:44px}
-.contact h2{color:#fff}
-.contact .lead{color:#aebdd4}
-.brief{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:20px}
-.brief h3{color:#fff;font-size:1rem;margin-bottom:10px}
-.brief li{margin:6px 0 6px 18px;font-size:.95rem;color:#c9d6ea}
+.contact{background:radial-gradient(700px 380px at 90% 0%,rgba(207,122,69,.3),transparent 60%),radial-gradient(600px 340px at 0% 110%,rgba(163,177,132,.18),transparent 60%),linear-gradient(160deg,rgba(255,243,224,.09),rgba(255,243,224,.03));border:1px solid var(--line);color:var(--text);border-radius:24px;padding:44px;backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);box-shadow:var(--shadow)}
+.contact h2{color:var(--ink)}
+.contact .lead{color:var(--muted)}
+.brief{background:rgba(0,0,0,.22);border:1px solid var(--line);border-radius:14px;padding:20px}
+.brief h3{color:var(--ink);font-size:1rem;margin-bottom:10px}
+.brief li{margin:6px 0 6px 18px;font-size:.95rem;color:var(--text)}
 .mailrow{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:22px}
-.copybtn{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.3);padding:11px 18px;border-radius:999px;font-weight:700;cursor:pointer;font-size:.93rem}
-.copybtn:hover{background:rgba(255,255,255,.16)}
-footer{padding:30px 0 40px;color:var(--muted);font-size:.9rem}
+.copybtn{background:var(--panel);color:var(--ink);border:1px solid var(--line);padding:11px 18px;border-radius:999px;font-weight:700;cursor:pointer;font-size:.93rem;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.copybtn:hover{border-color:rgba(230,176,106,.55)}
+footer{padding:30px 0 42px;color:var(--muted);font-size:.9rem;border-top:1px solid rgba(232,207,170,.09)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
 .reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.card,.btn{transition:none}}
 @media (max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}.hero-grid{grid-template-columns:1fr}}
 @media (max-width:640px){
   .grid-3,.grid-2{grid-template-columns:1fr}
-  .navlinks{display:none;position:absolute;top:62px;left:0;right:0;background:var(--ink);flex-direction:column;padding:16px 20px;gap:14px;align-items:flex-start}
+  .navlinks{display:none;position:absolute;top:64px;left:0;right:0;background:rgba(23,18,14,.96);backdrop-filter:blur(16px);flex-direction:column;padding:16px 20px;gap:14px;align-items:flex-start;border-bottom:1px solid var(--line)}
   .navlinks.open{display:flex}
   .burger{display:block}
   .tl{grid-template-columns:1fr;gap:4px}
   .contact{padding:28px 20px}
-  section{padding:52px 0}
+  section{padding:54px 0}
+  .hero{padding:64px 0 56px}
 }
 </style>
 </head>
@@ -233,51 +258,58 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <p class="lead">A selection of websites and portals I have built or worked on for education, consultancy, travel and service organisations. Click through — the linked sites are live today.</p>
     <div class="grid grid-3" style="margin-top:30px">
       <div class="card work-card reveal">
-        <div class="work-head"><span class="mono m1">AO</span><div><h3>AOne Consultant</h3><div class="domain">aoneconsultant.co.uk</div></div></div>
+        <figure class="shot"><div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">aoneconsultant.co.uk</span></div><img src="images/aoneconsultant.jpg" alt="Screenshot of the AOne Consultant website landing page" loading="lazy" data-shot="images/aoneconsultant.jpg" data-title="AOne Consultant — aoneconsultant.co.uk" data-live="https://aoneconsultant.co.uk"></figure>
+        <h3>AOne Consultant</h3><div class="domain">aoneconsultant.co.uk</div>
         <p>Website for an education consultancy serving students across Pakistan and the UK.</p>
         <div class="tagrow"><span class="tag">Consultancy</span><span class="tag">Website</span></div>
-        <a class="visit" href="https://aoneconsultant.co.uk" target="_blank" rel="noopener">Visit site →</a>
+        <div class="btn-row"><a class="btn btn-live" href="https://aoneconsultant.co.uk" target="_blank" rel="noopener">Live preview ↗</a><button class="btn btn-shot" type="button" data-shot="images/aoneconsultant.jpg" data-title="AOne Consultant — aoneconsultant.co.uk" data-live="https://aoneconsultant.co.uk">View screenshot</button></div>
       </div>
       <div class="card work-card reveal">
-        <div class="work-head"><span class="mono m2">EC</span><div><h3>Evergreen College</h3><div class="domain">evergreencollege.global</div></div></div>
+        <figure class="shot"><div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">evergreencollege.global</span></div><img src="images/evergreen-college.jpg" alt="Screenshot of the Evergreen College website landing page" loading="lazy" data-shot="images/evergreen-college.jpg" data-title="Evergreen College — evergreencollege.global" data-live="https://evergreencollege.global"></figure>
+        <h3>Evergreen College</h3><div class="domain">evergreencollege.global</div>
         <p>Website for a UK college in Ilford offering diploma and degree-foundation programmes in law, business, computing and technology.</p>
         <div class="tagrow"><span class="tag">Education</span><span class="tag">Website</span></div>
-        <a class="visit" href="https://evergreencollege.global" target="_blank" rel="noopener">Visit site →</a>
+        <div class="btn-row"><a class="btn btn-live" href="https://evergreencollege.global" target="_blank" rel="noopener">Live preview ↗</a><button class="btn btn-shot" type="button" data-shot="images/evergreen-college.jpg" data-title="Evergreen College — evergreencollege.global" data-live="https://evergreencollege.global">View screenshot</button></div>
       </div>
       <div class="card work-card reveal">
-        <div class="work-head"><span class="mono m3">UK</span><div><h3>University of Kamalia</h3><div class="domain">ukm.edu.pk</div></div></div>
+        <figure class="shot"><div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">ukm.edu.pk</span></div><img src="images/ukm.jpg" alt="Screenshot of the University of Kamalia website landing page" loading="lazy" data-shot="images/ukm.jpg" data-title="University of Kamalia — ukm.edu.pk" data-live="https://ukm.edu.pk"></figure>
+        <h3>University of Kamalia</h3><div class="domain">ukm.edu.pk</div>
         <p>Official website for a public-sector university in Punjab, Pakistan.</p>
         <div class="tagrow"><span class="tag">University</span><span class="tag">Public sector</span></div>
-        <a class="visit" href="https://ukm.edu.pk" target="_blank" rel="noopener">Visit site →</a>
+        <div class="btn-row"><a class="btn btn-live" href="https://ukm.edu.pk" target="_blank" rel="noopener">Live preview ↗</a><button class="btn btn-shot" type="button" data-shot="images/ukm.jpg" data-title="University of Kamalia — ukm.edu.pk" data-live="https://ukm.edu.pk">View screenshot</button></div>
       </div>
       <div class="card work-card reveal">
-        <div class="work-head"><span class="mono m4">BG</span><div><h3>BGNU Jobs Portal</h3><div class="domain">careers.bgnu.edu.pk</div></div></div>
+        <figure class="shot"><div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">careers.bgnu.edu.pk</span></div><img src="images/bgnu-careers.jpg" alt="Screenshot of the BGNU jobs portal landing page" loading="lazy" data-shot="images/bgnu-careers.jpg" data-title="BGNU Jobs Portal — careers.bgnu.edu.pk" data-live="https://careers.bgnu.edu.pk"></figure>
+        <h3>BGNU Jobs Portal</h3><div class="domain">careers.bgnu.edu.pk</div>
         <p>Online recruitment portal where candidates apply for university positions.</p>
         <div class="tagrow"><span class="tag">Jobs portal</span><span class="tag">Web app</span></div>
-        <a class="visit" href="https://careers.bgnu.edu.pk" target="_blank" rel="noopener">Visit site →</a>
+        <div class="btn-row"><a class="btn btn-live" href="https://careers.bgnu.edu.pk" target="_blank" rel="noopener">Live preview ↗</a><button class="btn btn-shot" type="button" data-shot="images/bgnu-careers.jpg" data-title="BGNU Jobs Portal — careers.bgnu.edu.pk" data-live="https://careers.bgnu.edu.pk">View screenshot</button></div>
       </div>
       <div class="card work-card reveal">
-        <div class="work-head"><span class="mono m5">BG</span><div><h3>Baba Guru Nanak University</h3><div class="domain">bgnu.edu.pk</div></div></div>
+        <figure class="shot"><div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">bgnu.edu.pk</span></div><img src="images/bgnu.jpg" alt="Screenshot of the Baba Guru Nanak University website landing page" loading="lazy" data-shot="images/bgnu.jpg" data-title="Baba Guru Nanak University — bgnu.edu.pk" data-live="https://bgnu.edu.pk"></figure>
+        <h3>Baba Guru Nanak University</h3><div class="domain">bgnu.edu.pk</div>
         <p>University website for Baba Guru Nanak University, Nankana Sahib.</p>
         <div class="tagrow"><span class="tag">University</span><span class="tag">Website</span></div>
-        <a class="visit" href="https://bgnu.edu.pk" target="_blank" rel="noopener">Visit site →</a>
+        <div class="btn-row"><a class="btn btn-live" href="https://bgnu.edu.pk" target="_blank" rel="noopener">Live preview ↗</a><button class="btn btn-shot" type="button" data-shot="images/bgnu.jpg" data-title="Baba Guru Nanak University — bgnu.edu.pk" data-live="https://bgnu.edu.pk">View screenshot</button></div>
       </div>
       <div class="card work-card reveal">
-        <div class="work-head"><span class="mono m6">AT</span><div><h3>AOne Tours &amp; Travel</h3><div class="domain">Travel website project</div></div></div>
+        <figure class="shot"><div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">AOne Tours &amp; Travel</span></div><div class="shot-placeholder"><div><b>AOne Tours &amp; Travel</b><span>Travel website project — original domain currently offline</span></div></div></figure>
+        <h3>AOne Tours &amp; Travel</h3><div class="domain">Travel website project</div>
         <p>Travel website for tours and travel services, including Umrah packages. The original domain is currently offline — ask me and I'll walk you through the project.</p>
         <div class="tagrow"><span class="tag">Travel</span><span class="tag">Website</span></div>
-        <a class="visit" href="#contact">Ask about this project →</a>
+        <div class="btn-row"><a class="btn btn-shot" href="#contact">Ask about this project</a></div>
       </div>
       <div class="card work-card reveal">
-        <div class="work-head"><span class="mono m7">KS</span><div><h3>Kaita Services</h3><div class="domain">kaitaservices.co.uk</div></div></div>
+        <figure class="shot"><div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">kaitaservices.co.uk</span></div><img src="images/kaita-services.jpg" alt="Screenshot of the Kaita Services website landing page" loading="lazy" data-shot="images/kaita-services.jpg" data-title="Kaita Services — kaitaservices.co.uk" data-live="https://kaitaservices.co.uk"></figure>
+        <h3>Kaita Services</h3><div class="domain">kaitaservices.co.uk</div>
         <p>Website for a UK plumbing, heating and air-conditioning company.</p>
         <div class="tagrow"><span class="tag">UK business</span><span class="tag">Website</span></div>
-        <a class="visit" href="https://kaitaservices.co.uk" target="_blank" rel="noopener">Visit site →</a>
+        <div class="btn-row"><a class="btn btn-live" href="https://kaitaservices.co.uk" target="_blank" rel="noopener">Live preview ↗</a><button class="btn btn-shot" type="button" data-shot="images/kaita-services.jpg" data-title="Kaita Services — kaitaservices.co.uk" data-live="https://kaitaservices.co.uk">View screenshot</button></div>
       </div>
       <div class="card work-card reveal">
         <div class="work-head"><span class="mono m1">+</span><div><h3>And more</h3><div class="domain">Client &amp; internal projects</div></div></div>
         <p>More websites, CRM work, attendance systems, WordPress fixes and PDF automation for clients and employers. Ask me about work similar to yours.</p>
-        <a class="visit" href="#contact">Ask about similar work →</a>
+        <div class="btn-row"><a class="btn btn-live" href="#contact">Ask about similar work</a></div>
       </div>
     </div>
   </div>
@@ -367,10 +399,23 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <button class="copybtn" id="copyEmail" type="button">Copy my email</button>
         <a class="btn btn-ghost" href="https://github.com/wakas-ahmad" target="_blank" rel="noopener">GitHub profile</a>
       </div>
-      <p id="copied" style="margin-top:12px;color:#2dd4bf;font-weight:700;display:none">Email copied: waqasali670@gmail.com</p>
+      <p id="copied" style="margin-top:12px;color:#a3b184;font-weight:700;display:none">Email copied: waqasali670@gmail.com</p>
     </div>
   </div>
 </section>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Website screenshot preview">
+  <div class="lb-inner">
+    <img id="lbImg" src="" alt="Website screenshot preview">
+    <div class="lb-foot">
+      <b id="lbTitle">Screenshot</b>
+      <span style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn btn-live" id="lbLive" href="#" target="_blank" rel="noopener">Live preview ↗</a>
+        <button class="lb-close" id="lbClose" type="button">Close</button>
+      </span>
+    </div>
+  </div>
+</div>
 
 <footer>
   <div class="wrap">
@@ -387,6 +432,13 @@ document.getElementById('copyEmail').addEventListener('click',function(){
   var done=function(){var el=document.getElementById('copied');el.style.display='block';setTimeout(function(){el.style.display='none';},4000);};
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText('waqasali670@gmail.com').then(done).catch(done);}else{done();}
 });
+var lb=document.getElementById('lightbox'),lbImg=document.getElementById('lbImg'),lbTitle=document.getElementById('lbTitle'),lbLive=document.getElementById('lbLive');
+function openLb(el){lbImg.src=el.getAttribute('data-shot');lbImg.alt=el.getAttribute('data-title')+' screenshot';lbTitle.textContent=el.getAttribute('data-title');lbLive.href=el.getAttribute('data-live');lb.classList.add('open');document.body.style.overflow='hidden';}
+function closeLb(){lb.classList.remove('open');document.body.style.overflow='';lbImg.src='';}
+document.querySelectorAll('[data-shot]').forEach(function(el){el.addEventListener('click',function(){openLb(el);});});
+document.getElementById('lbClose').addEventListener('click',closeLb);
+lb.addEventListener('click',function(e){if(e.target===lb)closeLb();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeLb();});
 if('IntersectionObserver' in window){
   var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.12});
   document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
