@@ -137,6 +137,18 @@ details p{color:var(--muted);margin-top:8px;font-size:.96rem}
 .brief{background:rgba(0,0,0,.22);border:1px solid var(--line);border-radius:14px;padding:20px}
 .brief h3{color:var(--ink);font-size:1rem;margin-bottom:10px}
 .brief li{margin:6px 0 6px 18px;font-size:.95rem;color:var(--text)}
+.cform{margin-top:26px;text-align:left;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:20px;padding:26px}
+.cform .frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cform label{display:block;font-size:.86rem;font-weight:700;color:var(--muted);margin:0 0 6px}
+.cform input,.cform select,.cform textarea{width:100%;background:rgba(23,18,14,.55);border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:var(--ink);font:inherit;font-size:.98rem;margin-bottom:14px}
+.cform textarea{min-height:110px;resize:vertical}
+.cform input:focus,.cform select:focus,.cform textarea:focus{outline:none;border-color:var(--clay)}
+.cform .formnote{font-size:.85rem;color:var(--muted);margin-top:12px}
+.cform .formstatus{font-weight:700;margin-top:14px;display:none}
+.cform .formstatus.ok{display:block;color:#a3b184}
+.cform .formstatus.err{display:block;color:#e8a08a}
+.hp{position:absolute;left:-9999px;top:-9999px}
+@media(max-width:640px){.cform .frow{grid-template-columns:1fr}.cform{padding:20px}}
 .mailrow{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:22px}
 .copybtn{background:var(--panel);color:var(--ink);border:1px solid var(--line);padding:11px 18px;border-radius:999px;font-weight:700;cursor:pointer;font-size:.93rem;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 .copybtn:hover{border-color:rgba(217,189,143,.6)}
@@ -508,7 +520,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       </details>
       <details class="reveal">
         <summary>How do we start?</summary>
-        <p>Send one email with your website link (or "no site yet"), what you need, and any deadline. I reply with a clear next step and a fixed price. If I'm not the right fit, I'll say so honestly.</p>
+        <p>Fill the short form below (or email me) with your website link, what you need, and any deadline. I reply with a clear next step and a fixed price. If I'm not the right fit, I'll say so honestly.</p>
       </details>
       <details class="reveal">
         <summary>What do you need from me?</summary>
@@ -524,14 +536,39 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <span class="eyebrow">Start a project</span>
       <h2>Tell me what your website needs</h2>
       <p class="lead">One message is enough to start. I reply with a clear next step and a fixed quote — and if I'm not the right fit, I'll say so honestly.</p>
+      <form class="cform" id="contactForm" action="https://formspree.io/f/xqpbkawg" method="POST">
+        <div class="frow">
+          <div><label for="f-name">Your name</label><input id="f-name" name="name" type="text" required autocomplete="name" placeholder="Jane Smith"></div>
+          <div><label for="f-email">Your email</label><input id="f-email" name="email" type="email" required autocomplete="email" placeholder="jane@company.com"></div>
+        </div>
+        <div class="frow">
+          <div><label for="f-need">What do you need?</label>
+            <select id="f-need" name="need">
+              <option>Fix my website</option><option>New business website</option><option>Web app, SaaS or portal</option>
+              <option>AI feature for my app</option><option>PDF / document automation</option><option>CRM setup or help</option><option>Something else</option>
+            </select></div>
+          <div><label for="f-budget">Budget range</label>
+            <select id="f-budget" name="budget">
+              <option>Not sure yet</option><option>Under $100</option><option>$100 – $300</option><option>$300 – $500</option><option>$500 – $1,000</option><option>$1,000+</option>
+            </select></div>
+        </div>
+        <label for="f-site">Your website link (optional)</label>
+        <input id="f-site" name="website" type="text" placeholder="yourwebsite.com — or leave blank">
+        <label for="f-msg">Tell me about it</label>
+        <textarea id="f-msg" name="message" required placeholder="What's wrong, or what do you want built? Any deadline?"></textarea>
+        <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="_subject" value="New enquiry — Waqas Portfolio">
+        <button class="btn btn-primary" type="submit" id="sendBtn" style="width:100%">Send — get my free quote</button>
+        <p class="formstatus" id="formStatus" role="status"></p>
+        <p class="formnote">Goes straight to my inbox. No spam, no mailing lists — I reply personally with a fixed quote.</p>
+      </form>
       <div class="grid grid-2" style="margin-top:26px">
         <div class="brief">
-          <h3>Include these four things</h3>
+          <h3>What happens next</h3>
           <ul>
-            <li>Your website link (or "no site yet")</li>
-            <li>What you need: fix, new site, web app, portal, CRM, AI or PDF feature</li>
-            <li>Any deadline you are working to</li>
-            <li>Your budget range — so my fixed quote fits first time (fixes from $49)</li>
+            <li>I reply with a clear next step and a fixed price — before any work starts</li>
+            <li>Small fixes start from $49; bigger builds are priced per scope</li>
+            <li>If I'm not the right fit, I'll say so honestly</li>
           </ul>
         </div>
         <div class="brief">
@@ -544,7 +581,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         </div>
       </div>
       <div class="mailrow">
-        <a class="btn btn-primary" href="mailto:waqasali670@gmail.com?subject=Website%20project%20enquiry&body=Hi%20Waqas%2C%0A%0AMy%20website%3A%20%0AWhat%20I%20need%3A%20%0AMy%20deadline%3A%20%0A%0AThanks">Email me for my free quote</a>
+        <a class="btn btn-ghost" href="mailto:waqasali670@gmail.com?subject=Website%20project%20enquiry&body=Hi%20Waqas%2C%0A%0AMy%20website%3A%20%0AWhat%20I%20need%3A%20%0AMy%20deadline%3A%20%0A%0AThanks">Prefer email? Write to me</a>
         <button class="copybtn" id="copyEmail" type="button">Copy my email</button>
         <a class="btn btn-ghost" href="https://github.com/wakas-ahmad" target="_blank" rel="noopener">GitHub profile</a>
         <span id="copied" style="color:#a3b184;font-weight:700;display:none">Copied ✓</span>
@@ -587,6 +624,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 var burger=document.getElementById('burger'),links=document.getElementById('navlinks');
 burger.addEventListener('click',function(){var open=links.classList.toggle('open');burger.setAttribute('aria-expanded',open);});
 links.addEventListener('click',function(e){if(e.target.tagName==='A'){links.classList.remove('open');burger.setAttribute('aria-expanded','false');}});
+var cf=document.getElementById('contactForm');
+if(cf){cf.addEventListener('submit',function(e){e.preventDefault();var btn=document.getElementById('sendBtn'),st=document.getElementById('formStatus');btn.disabled=true;btn.textContent='Sending…';st.className='formstatus';fetch(cf.action,{method:'POST',body:new FormData(cf),headers:{'Accept':'application/json'}}).then(function(r){if(r.ok){cf.reset();st.textContent='Sent ✓ — thank you. I\'ll reply with a fixed quote.';st.className='formstatus ok';btn.textContent='Sent ✓';}else{throw new Error('bad');}}).catch(function(){st.textContent='Something went wrong — please email me at waqasali670@gmail.com instead.';st.className='formstatus err';btn.disabled=false;btn.textContent='Send — get my free quote';});});}
 document.getElementById('copyEmail').addEventListener('click',function(){
   var done=function(){var el=document.getElementById('copied');el.style.display='block';setTimeout(function(){el.style.display='none';},4000);};
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText('waqasali670@gmail.com').then(done).catch(done);}else{done();}
