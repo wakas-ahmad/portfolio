@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Waqas Portfolio — Test v2 | Laravel, React, SaaS, WordPress &amp; AI</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Waqas builds and fixes websites and web apps: Laravel, React, SaaS, WordPress, AI and PDF automation. Fixed quote before I start.">
+<link rel="canonical" href="https://wakas-ahmad.github.io/portfolio/">
+<meta property="og:title" content="Waqas Portfolio — Software Engineer">
+<meta property="og:description" content="I build and fix websites and web apps businesses rely on: PHP/Laravel, React/Vue SPAs, SaaS products, WordPress, CRM, AI integration and PDF automation.">
+<meta property="og:image" content="https://wakas-ahmad.github.io/portfolio/images/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://wakas-ahmad.github.io/portfolio/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0d10'/%3E%3Ctext x='30' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='%23f4f0e7' text-anchor='middle'%3EW%3C/text%3E%3Ccircle cx='47' cy='38' r='4' fill='%23f2a65a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0d10; --panel:#10141a; --panel2:#11161c; --border:#20262e; --border2:#262d36;
+  --hair:#1d2229; --text:#f4f0e7; --gray:#a7aeb8; --muted:#7d8590;
+  --accent:#f2a65a; --accent-text:#14100b; --max:1100px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Instrument Sans","Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:var(--accent-text);padding:10px 16px;font-weight:600;z-index:99}
+.skip:focus{left:12px;top:12px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px;position:relative}
+.glow{position:relative}
+.glow::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(760px 420px at 50% 42%,rgba(88,62,32,.32),rgba(42,31,20,.16) 45%,transparent 72%)}
+.glow>*{position:relative}
+/* Header — 56px sticky, transparent at top */
+header.site{position:sticky;top:0;z-index:60;height:56px;background:transparent;transition:background .2s ease,border-color .2s ease;border-bottom:1px solid transparent}
+header.site.scrolled{background:rgba(10,13,16,.96);border-bottom-color:#1e242c}
+.nav{display:flex;align-items:center;justify-content:space-between;height:56px;gap:16px}
+.logo{font-size:17px;font-weight:600;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
+.logo .dot{color:var(--accent)}
+.navcluster{display:flex;align-items:center;gap:22px}
+.navcluster>a.nl{font-size:14px;font-weight:500;color:#9aa3ad;text-decoration:none}
+.navcluster>a.nl:hover{color:var(--text)}
+.pill{display:inline-flex;align-items:center;gap:7px;background:#241a12;border:1px solid #4a3421;color:var(--accent);border-radius:999px;height:30px;padding:0 13px;font-size:13px;font-weight:600;text-decoration:none;white-space:nowrap}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:block}
+.btn{display:inline-flex;align-items:center;gap:7px;border-radius:8px;padding:11px 16px;font-size:14px;font-weight:600;text-decoration:none;border:1px solid transparent;cursor:pointer;font-family:inherit;line-height:1;min-height:40px}
+.btn-primary{background:var(--accent);color:var(--accent-text)}
+.btn-primary:hover{filter:brightness(1.07)}
+.btn-outline{background:transparent;color:var(--text);border-color:var(--border2)}
+.btn-outline:hover{border-color:#3a434f}
+.btn-accent-outline{background:transparent;color:var(--accent);border-color:var(--accent)}
+.btn-sm{padding:7px 12px;min-height:32px;border-radius:7px;font-size:13.5px}
+.burger{display:none;width:38px;height:38px;border-radius:8px;border:1px solid var(--border2);background:transparent;color:var(--text);font-size:18px;cursor:pointer}
+.mailicon{display:none;width:38px;height:38px;border-radius:8px;border:1px solid var(--border2);place-items:center;color:var(--accent);text-decoration:none}
+.mobilemenu{display:none}
+/* Hero */
+.hero{min-height:calc(100vh - 56px);display:flex;align-items:center;padding:70px 0 90px}
+.two{display:grid;grid-template-columns:minmax(0,475px) minmax(0,520px);gap:60px;align-items:center;justify-content:space-between;width:100%}
+.eyebrow{font-size:13px;font-weight:500;color:var(--muted)}
+.eyebrow-accent{display:flex;align-items:center;gap:10px;color:var(--accent);font-size:13px;font-weight:600}
+.eyebrow-accent::before{content:"";width:24px;height:2px;background:var(--accent);border-radius:2px}
+h1{font-size:60px;line-height:1.03;letter-spacing:-.025em;font-weight:600;margin:18px 0 20px}
+h1 .dot{color:var(--accent)}
+h2{font-size:39px;line-height:1.15;letter-spacing:-.02em;font-weight:600;margin:14px 0 14px}
+h3{font-size:17px;font-weight:600;margin:0}
+.lead{color:var(--gray);font-size:17px;line-height:1.6;margin:0;max-width:475px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.smallline{margin-top:16px;font-size:13px;color:var(--muted)}
+.smallline a{color:var(--text);text-decoration:none;border-bottom:2px solid rgba(242,166,90,.55);padding-bottom:1px;font-weight:500}
+/* Device mockup visual (floating, no card frame) */
+.mockup{position:relative;width:520px;max-width:100%;height:390px;margin:0 auto}
+.laptop{position:absolute;left:30px;top:18px;width:440px;transform:perspective(1100px) rotateY(-9deg) rotateX(2deg)}
+.laptop .screen{position:relative;border:1px solid #2c333d;border-radius:12px;overflow:hidden;background:#0d1117;box-shadow:0 30px 60px rgba(0,0,0,.55)}
+.laptop .screen img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;display:block}
+.laptop .base{height:12px;margin:0 -16px;background:linear-gradient(#232a33,#12161c);border-radius:0 0 14px 14px}
+.phone{position:absolute;left:0;bottom:0;width:118px;border:1px solid #2c333d;border-radius:20px;overflow:hidden;background:#0d1117;box-shadow:0 24px 44px rgba(0,0,0,.6)}
+.phone img{width:100%;aspect-ratio:9/17;object-fit:cover;object-position:top;display:block}
+.mockup .shot2{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transition:opacity .9s ease}
+.mockup.swap .shot2{opacity:1}
+.mockup.swap .shot1{opacity:0}
+.mockup .shot1{transition:opacity .9s ease}
+/* Numbered sections */
+.numsec{min-height:96vh;display:flex;align-items:center;padding:90px 0}
+.counter{font-size:12.5px;font-weight:600;color:var(--muted);margin-bottom:18px}
+.offer-head{display:flex;gap:14px;align-items:center;margin-bottom:20px}
+.appicon{width:44px;height:44px;border-radius:10px;background:var(--panel2);border:1px solid var(--border);display:grid;place-items:center;color:var(--accent);flex:0 0 auto}
+.appicon svg{width:23px;height:23px}
+.offer-name{font-size:19px;font-weight:600;line-height:1.2}
+.offer-price{font-size:13px;color:var(--muted);margin-top:2px}
+.numsec h2{font-size:37px}
+.dashlist{list-style:none;padding:0;margin:20px 0 24px}
+.dashlist li{position:relative;padding-left:26px;margin:13px 0;font-size:15.5px;font-weight:500;color:var(--text)}
+.dashlist li::before{content:"";position:absolute;left:0;top:.68em;width:14px;height:2.5px;border-radius:2px;background:var(--accent)}
+.btnrow{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.textlink{font-size:14px;font-weight:500;text-decoration:none;display:inline-flex;gap:7px;align-items:center}
+.textlink:hover{color:var(--accent)}
+/* Major sections */
+.major{border-top:1px solid var(--hair);padding:110px 0}
+.sechead{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.sechead .lead{max-width:640px;font-size:16px}
+.banner{display:flex;align-items:center;gap:16px;background:#11161d;border:1px solid #232a33;border-radius:12px;padding:16px 18px;text-decoration:none;margin-top:34px}
+.banner:hover{border-color:#3a434f}
+.banner .icons{display:flex}
+.banner .icons span{width:34px;height:34px;border-radius:9px;background:var(--panel2);border:1px solid var(--border);display:grid;place-items:center;color:var(--accent);margin-left:-8px;font-size:15px}
+.banner .icons span:first-child{margin-left:0}
+.banner b{font-weight:600}
+.banner .bt{color:var(--gray);font-size:14.5px}
+.banner .arr{margin-left:auto;color:var(--accent);font-size:18px}
+.grid{display:grid;gap:24px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.svcgrid{margin-top:26px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:12px 12px 20px;transition:border-color .18s ease}
+.card:hover{border-color:rgba(242,166,90,.65)}
+.card:hover h3{color:var(--accent)}
+.card .thumb{border-radius:10px;overflow:hidden}
+.card .thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;display:block}
+.card .cbody{padding:16px 8px 0}
+.card .chead{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.card .appicon{width:36px;height:36px;border-radius:9px}
+.card .appicon svg{width:19px;height:19px}
+.card .price{font-size:12px;color:var(--muted)}
+.card p{font-size:14.5px;color:var(--gray);margin:0;line-height:1.55}
+.card .more{margin-top:14px}
+/* Stats panel */
+.statpanel{background:var(--panel2);border:1px solid #1f262f;border-radius:20px;padding:40px;display:grid;grid-template-columns:260px 1fr 1fr 1fr;gap:32px;margin-top:10px}
+.statpanel h2{font-size:26px;margin:0 0 10px}
+.statpanel .sub{font-size:14px;color:var(--gray);margin:0;line-height:1.55}
+.stat{border-top:1px solid #2c333d;padding-top:18px}
+.stat b{display:block;font-size:52px;line-height:1;font-weight:600;letter-spacing:-.02em}
+.stat .lab{font-size:15px;font-weight:600;margin-top:12px}
+.stat .cap{font-size:13.5px;color:var(--gray);margin-top:5px;line-height:1.5}
+/* Masonry proof cards */
+.masonry{columns:3;column-gap:20px;margin-top:34px}
+.mcard{break-inside:avoid;background:var(--panel);border:1px solid #20262f;border-radius:14px;padding:21px;margin-bottom:20px}
+.mcard p{font-size:15px;line-height:1.55;margin:0;color:var(--text)}
+.mcard .mfoot{display:flex;gap:11px;align-items:center;margin-top:17px}
+.avatar{width:30px;height:30px;border-radius:50%;background:#1c232c;border:1px solid var(--border);display:grid;place-items:center;font-size:13px;font-weight:600;color:var(--accent);flex:0 0 auto}
+.mcard .mname{font-size:13px;font-weight:600;line-height:1.25}
+.mcard .mmeta{font-size:11.5px;color:var(--muted);line-height:1.35}
+/* Guides table */
+.guides{margin-top:34px;background:#0d1117;border:1px solid var(--border);border-radius:16px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+.gcell{padding:26px 28px;border-top:1px solid var(--hair);text-decoration:none;display:block;min-height:150px}
+.gcell:nth-child(-n+2){border-top:none}
+.gcell:nth-child(odd){border-right:1px solid var(--hair)}
+.gcell:hover h3{color:var(--accent)}
+.gcell p{font-size:14px;color:var(--gray);margin:9px 0 0;line-height:1.55;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+/* FAQ */
+details{border-top:1px solid var(--hair);padding:19px 0}
+details:last-of-type{border-bottom:1px solid var(--hair)}
+summary{font-weight:600;cursor:pointer;font-size:16.5px}
+details p{color:var(--gray);font-size:15.5px;max-width:72ch;line-height:1.6}
+/* Hire me + form */
+.hirerow{display:grid;grid-template-columns:560px auto;gap:40px;align-items:end;justify-content:space-between}
+.hirerow .lead{font-size:16px;max-width:560px}
+.hirebtns{display:flex;gap:12px;flex-wrap:wrap}
+.tagrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.tag{border:1px solid var(--border);border-radius:999px;padding:5px 11px;font-size:12.5px;color:var(--gray);font-weight:500}
+.formpanel{background:var(--panel2);border:1px solid #1f262f;border-radius:20px;padding:36px;margin-top:44px}
+.cform{display:grid;gap:14px;margin-top:22px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{font-weight:600;display:block;margin-bottom:6px;font-size:14px}
+input,select,textarea{width:100%;background:#0c0f13;border:1px solid var(--border2);border-radius:8px;color:var(--text);padding:12px 13px;font-family:inherit;font-size:15px}
+textarea{min-height:124px;resize:vertical}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.formnote{color:var(--muted);font-size:13px;margin:0}
+/* Footer */
+footer.site{border-top:1px solid var(--hair);padding:80px 0 0;color:var(--gray)}
+.footgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:34px;align-items:start}
+.footbrand{padding-top:26px}
+.footbrand .logo{font-size:22px}
+.footbrand p{font-size:14px;line-height:1.55;max-width:340px;margin:12px 0 8px}
+.footbrand .loc{font-size:12px;color:var(--muted)}
+.foot-title{color:var(--text);font-size:14px;font-weight:600;margin-bottom:14px}
+.footgrid ul{list-style:none;padding:0;margin:0;display:grid;gap:18px}
+.footgrid ul a{font-size:13px;text-decoration:none}
+.footgrid ul a:hover{color:var(--text)}
+.emailpill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--border2);border-radius:999px;padding:9px 15px;font-size:13px;text-decoration:none;color:var(--text)}
+.iconrow{display:flex;gap:10px;margin-top:16px}
+.iconbtn{width:36px;height:36px;border-radius:8px;border:1px solid var(--border2);display:grid;place-items:center;text-decoration:none;font-size:14px;font-weight:700}
+.bottombar{border-top:1px solid var(--hair);margin-top:56px;padding:24px 0;display:flex;gap:22px;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+.bottombar a{text-decoration:none}
+.bottombar .avail{margin-left:auto;display:inline-flex;gap:8px;align-items:center;border:1px solid var(--border);border-radius:999px;padding:7px 13px;color:var(--gray)}
+.bottombar .avail i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:block}
+/* Responsive */
+@media(max-width:1020px){
+  .two{grid-template-columns:1fr;gap:44px}
+  .mockup{margin:0 auto}
+  .statpanel{grid-template-columns:1fr 1fr}
+  .hirerow{grid-template-columns:1fr}
+}
+@media(max-width:920px){
+  .navcluster{display:none}
+  .burger{display:block}
+  .mailicon{display:grid}
+  .mobilemenu{position:absolute;top:56px;left:16px;right:16px;background:#11161c;border:1px solid var(--border);border-radius:14px;padding:18px;flex-direction:column;gap:16px;align-items:flex-start}
+  .mobilemenu.open{display:flex}
+  .mobilemenu>a{font-size:16px;font-weight:500;text-decoration:none;color:var(--gray)}
+}
+@media(max-width:760px){
+  .hero{min-height:auto;padding:56px 0 70px}
+  h1{font-size:46px}
+  h2{font-size:32px}
+  .numsec{min-height:auto;padding:70px 0}
+  .numsec h2{font-size:30px}
+  .mockup{width:100%;height:300px}
+  .laptop{left:16px;width:78%}
+  .phone{width:92px}
+  .major{padding:80px 0}
+  .grid-3{grid-template-columns:1fr}
+  .statpanel{grid-template-columns:1fr;padding:28px}
+  .masonry{columns:1}
+  .guides{grid-template-columns:1fr}
+  .gcell{border-right:none!important}
+  .gcell:nth-child(2){border-top:1px solid var(--hair)}
+  .frow{grid-template-columns:1fr}
+  .footgrid{grid-template-columns:1fr 1fr}
+  .formpanel{padding:24px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mockup .shot1,.mockup .shot2{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site" id="siteHeader">
+  <div class="wrap nav">
+    <a class="logo" href="#top">Waqas Portfolio<span class="dot">.</span></a>
+    <nav class="navcluster" aria-label="Main">
+      <a class="nl" href="#services">Services</a>
+      <a class="pill" href="#contact"><i></i>Fix from $49</a>
+      <a class="nl" href="#guides">Guides</a>
+      <a class="nl" href="#work">Work</a>
+      <a class="btn btn-primary btn-sm" href="#contact">Hire me</a>
+      <a class="btn btn-accent-outline btn-sm" href="mailto:waqasali670@gmail.com">✉ Email</a>
+    </nav>
+    <div style="display:flex;gap:10px;align-items:center">
+      <a class="mailicon" href="mailto:waqasali670@gmail.com" aria-label="Email Waqas">✉</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <nav class="mobilemenu" id="mobileMenu" aria-label="Mobile">
+    <a href="#services">Services</a>
+    <a href="#work">Work</a>
+    <a href="#guides">Guides</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+    <a class="pill" href="#contact"><i></i>Fix from $49</a>
+    <a class="btn btn-primary" href="#contact">Hire me</a>
+  </nav>
+</header>
+<main id="main">
+<section class="hero glow" id="top">
+  <div class="wrap two">
+    <div>
+      <div class="eyebrow">Software engineer · Freelance since 2019</div>
+      <h1>I build and fix websites businesses rely on<span class="dot">.</span></h1>
+      <p class="lead">I’m Waqas, a software engineer. I help businesses launch, repair and upgrade their websites and web apps — PHP/Laravel backends, React and Vue front-ends, SaaS products, WordPress fixes, custom portals, CRM support, AI features and PDF automation.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#contact">Get my free quote →</a>
+        <a class="btn btn-outline" href="#work">See live websites</a>
+      </div>
+      <p class="smallline">Fix guarantee: if I can’t fix it, you don’t pay for the fix attempt. <a href="#contact">Start with one small fix</a></p>
+    </div>
+    <div class="mockup" data-crossfade aria-label="Preview of websites built by Waqas">
+      <div class="laptop"><div class="screen">
+        <img class="shot1" src="https://wakas-ahmad.github.io/portfolio/images/aoneconsultant.jpg" alt="AOne Consultant website on a laptop screen">
+        <img class="shot2" src="https://wakas-ahmad.github.io/portfolio/images/kaita-services.jpg" alt="Kaita Services website on a laptop screen">
+      </div><div class="base"></div></div>
+      <div class="phone"><img src="https://wakas-ahmad.github.io/portfolio/images/evergreen-college.jpg" alt="Evergreen College website on a phone screen"></div>
+    </div>
+  </div>
+</section>
+
+<section class="numsec glow" id="services" aria-label="Web apps, SaaS and portals">
+  <div class="wrap two">
+    <div>
+      <div class="counter">01 / 04</div>
+      <div class="offer-head">
+        <div class="appicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg></div>
+        <div><div class="offer-name">Web Apps, SaaS &amp; Portals</div><div class="offer-price">Fixed quote first, then from $499 once</div></div>
+      </div>
+      <h2>Replace spreadsheets with a system that works</h2>
+      <p class="lead">Full-stack web applications — SaaS products, single-page apps and portals with PHP/Laravel backends, React and Vue front-ends, SQL databases and REST APIs, deployed on PaaS hosting.</p>
+      <ul class="dashlist">
+        <li>SaaS products &amp; SPA dashboards</li>
+        <li>Online attendance and application systems</li>
+        <li>Admin dashboards, accounts &amp; reports</li>
+      </ul>
+      <div class="btnrow">
+        <a class="btn btn-outline" href="#contact">Build my web app →</a>
+        <a class="textlink" href="https://careers.bgnu.edu.pk" target="_blank" rel="noopener">◉ Live portal</a>
+      </div>
+    </div>
+    <div class="mockup" data-crossfade aria-label="BGNU Jobs Portal preview">
+      <div class="laptop"><div class="screen">
+        <img class="shot1" src="https://wakas-ahmad.github.io/portfolio/images/bgnu-careers.jpg" alt="BGNU Jobs Portal on a laptop screen" loading="lazy">
+        <img class="shot2" src="https://wakas-ahmad.github.io/portfolio/images/bgnu-careers-register.jpg" alt="BGNU Jobs Portal registration page on a laptop screen" loading="lazy">
+      </div><div class="base"></div></div>
+      <div class="phone"><img src="https://wakas-ahmad.github.io/portfolio/images/bgnu-careers-login.jpg" alt="BGNU Jobs Portal login on a phone screen" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="numsec glow" aria-label="WordPress rescue and fixes">
+  <div class="wrap two">
+    <div>
+      <div class="counter">02 / 04</div>
+      <div class="offer-head">
+        <div class="appicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg></div>
+        <div><div class="offer-name">WordPress Rescue &amp; Fixes</div><div class="offer-price">Fixed quote first, then from $49 once</div></div>
+      </div>
+      <h2>Broken site? Start with one small fix</h2>
+      <p class="lead">Your site is broken, slow, or misbehaving after an update. I find the cause and fix it — without forcing a full rebuild. If I can’t fix it, you don’t pay for the fix attempt.</p>
+      <ul class="dashlist">
+        <li>Errors, white screens &amp; plugin conflicts</li>
+        <li>Broken layouts, forms &amp; checkout issues</li>
+        <li>Speed, updates &amp; clean-up</li>
+      </ul>
+      <div class="btnrow"><a class="btn btn-outline" href="#contact">Fix my WordPress site →</a></div>
+    </div>
+    <div class="mockup" data-crossfade aria-label="Kaita Services website preview">
+      <div class="laptop"><div class="screen">
+        <img class="shot1" src="https://wakas-ahmad.github.io/portfolio/images/kaita-services.jpg" alt="Kaita Services website on a laptop screen" loading="lazy">
+        <img class="shot2" src="https://wakas-ahmad.github.io/portfolio/images/kaita-services-services.jpg" alt="Kaita Services services page on a laptop screen" loading="lazy">
+      </div><div class="base"></div></div>
+      <div class="phone"><img src="https://wakas-ahmad.github.io/portfolio/images/kaita-services-contact.jpg" alt="Kaita Services contact page on a phone screen" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+<section class="numsec glow" aria-label="Business websites">
+  <div class="wrap two">
+    <div>
+      <div class="counter">03 / 04</div>
+      <div class="offer-head">
+        <div class="appicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg></div>
+        <div><div class="offer-name">Business Websites</div><div class="offer-price">Fixed quote first, then from $299 once</div></div>
+      </div>
+      <h2>A clean website that turns visitors into enquiries</h2>
+      <p class="lead">Fast websites for consultancies, colleges, travel and service businesses — mobile-friendly, easy to update, with clear enquiry paths for your customers.</p>
+      <ul class="dashlist">
+        <li>WordPress, PHP/Laravel or React/Vue builds</li>
+        <li>Mobile-friendly and easy to update</li>
+        <li>Enquiry forms &amp; basic SEO setup</li>
+      </ul>
+      <div class="btnrow"><a class="btn btn-outline" href="#contact">Build my website →</a></div>
+    </div>
+    <div class="mockup" data-crossfade aria-label="AOne Consultant website preview">
+      <div class="laptop"><div class="screen">
+        <img class="shot1" src="https://wakas-ahmad.github.io/portfolio/images/aoneconsultant.jpg" alt="AOne Consultant website on a laptop screen" loading="lazy">
+        <img class="shot2" src="https://wakas-ahmad.github.io/portfolio/images/aoneconsultant-services.jpg" alt="AOne Consultant services page on a laptop screen" loading="lazy">
+      </div><div class="base"></div></div>
+      <div class="phone"><img src="https://wakas-ahmad.github.io/portfolio/images/aoneconsultant-destinations.jpg" alt="AOne Consultant destinations page on a phone screen" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="numsec glow" aria-label="AI, PDF and CRM automation">
+  <div class="wrap two">
+    <div>
+      <div class="counter">04 / 04</div>
+      <div class="offer-head">
+        <div class="appicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l1.8 4.6L18 9l-4.2 1.4L12 15l-1.8-4.6L6 9l4.2-1.4z"/></svg></div>
+        <div><div class="offer-name">AI, PDF &amp; CRM Automation</div><div class="offer-price">PDF from $149 · AI from $299 · CRM from $149</div></div>
+      </div>
+      <h2>Add the feature your current system is missing</h2>
+      <p class="lead">Practical AI features, one-click PDF generators and CRM clean-up inside the project you already have — no need to rebuild your whole system.</p>
+      <ul class="dashlist">
+        <li>Invoices, reports, certificates &amp; printable forms</li>
+        <li>Document processing, smart search and summaries</li>
+        <li>CRM workflows your team will actually follow</li>
+      </ul>
+      <div class="btnrow"><a class="btn btn-outline" href="#contact">Add this to my project →</a></div>
+    </div>
+    <div class="mockup" data-crossfade aria-label="Evergreen College website preview">
+      <div class="laptop"><div class="screen">
+        <img class="shot1" src="https://wakas-ahmad.github.io/portfolio/images/evergreen-college.jpg" alt="Evergreen College website on a laptop screen" loading="lazy">
+        <img class="shot2" src="https://wakas-ahmad.github.io/portfolio/images/evergreen-college-diploma.jpg" alt="Evergreen College diploma page on a laptop screen" loading="lazy">
+      </div><div class="base"></div></div>
+      <div class="phone"><img src="https://wakas-ahmad.github.io/portfolio/images/evergreen-college-ged.jpg" alt="Evergreen College GED page on a phone screen" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+<section class="major" id="work" aria-label="All services and live work">
+  <div class="wrap">
+    <div class="eyebrow-accent">Every service</div>
+    <div class="sechead">
+      <div>
+        <h2>Six services, one developer</h2>
+        <p class="lead">The four offers above, plus the specialist work behind them — every service here is work I have already done on real, live projects.</p>
+      </div>
+      <a class="btn btn-outline" href="#contact">All services →</a>
+    </div>
+    <a class="banner" href="#contact">
+      <span class="icons" aria-hidden="true"><span>●</span><span>◆</span><span>■</span><span>▲</span></span>
+      <span><b>Start small:</b> <span class="bt">one WordPress fix from $49, fixed quote before I start — if I can’t fix it, you don’t pay for the fix attempt.</span></span>
+      <span class="arr" aria-hidden="true">→</span>
+    </a>
+    <div class="grid grid-3 svcgrid">
+      <article class="card"><div class="thumb"><img src="https://wakas-ahmad.github.io/portfolio/images/bgnu-careers.jpg" alt="BGNU Jobs Portal screenshot" loading="lazy"></div><div class="cbody"><div class="chead"><div class="appicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg></div><div><h3>Web Apps, SaaS &amp; Portals</h3><div class="price">From $499 · fixed quote first</div></div></div><p>SaaS products, SPA dashboards and portals that replace spreadsheets and manual registers.</p><p class="more"><a class="textlink" href="https://careers.bgnu.edu.pk" target="_blank" rel="noopener">Live preview ↗</a></p></div></article>
+      <article class="card"><div class="thumb"><img src="https://wakas-ahmad.github.io/portfolio/images/kaita-services.jpg" alt="Kaita Services website screenshot" loading="lazy"></div><div class="cbody"><div class="chead"><div class="appicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg></div><div><h3>WordPress Rescue &amp; Fixes</h3><div class="price">From $49 · fixed quote first</div></div></div><p>Errors, broken layouts, plugin conflicts and slow pages fixed without a forced rebuild.</p><p class="more"><a class="textlink" href="https://kaitaservices.co.uk" target="_blank" rel="noopener">Live preview ↗</a></p></div></article>
+      <article class="card"><div class="thumb"><img src="https://wakas-ahmad.github.io/portfolio/images/aoneconsultant.jpg" alt="AOne Consultant website screenshot" loading="lazy"></div><div class="cbody"><div class="chead"><div class="appicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg></div><div><h3>Business Websites</h3><div class="price">From $299 · fixed quote first</div></div></div><p>Clean, fast websites for consultancies, colleges and service businesses that win enquiries.</p><p class="more"><a class="textlink" href="https://aoneconsultant.co.uk" target="_blank" rel="noopener">Live preview ↗</a></p></div></article>
+      <article class="card"><div class="thumb"><img src="https://wakas-ahmad.github.io/portfolio/images/bgnu.jpg" alt="Baba Guru Nanak University website screenshot" loading="lazy"></div><div class="cbody"><div class="chead"><div class="appicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M9 13h6M9 17h4"/></svg></div><div><h3>PDF &amp; Document Automation</h3><div class="price">From $149 · fixed quote first</div></div></div><p>Invoices, reports, certificates and application forms produced in one click inside your app.</p><p class="more"><a class="textlink" href="https://bgnu.edu.pk" target="_blank" rel="noopener">Live preview ↗</a></p></div></article>
+      <article class="card"><div class="thumb"><img src="https://wakas-ahmad.github.io/portfolio/images/ukm.jpg" alt="University of Kamalia website screenshot" loading="lazy"></div><div class="cbody"><div class="chead"><div class="appicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l1.8 4.6L18 9l-4.2 1.4L12 15l-1.8-4.6L6 9l4.2-1.4z"/></svg></div><div><h3>AI &amp; LLM Integration</h3><div class="price">From $299 · fixed quote first</div></div></div><p>Practical AI features in the project you already have — document processing, search, summaries.</p><p class="more"><a class="textlink" href="https://ukm.edu.pk" target="_blank" rel="noopener">Live preview ↗</a></p></div></article>
+      <article class="card"><div class="thumb"><img src="https://wakas-ahmad.github.io/portfolio/images/evergreen-college.jpg" alt="Evergreen College website screenshot" loading="lazy"></div><div class="cbody"><div class="chead"><div class="appicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><circle cx="17" cy="9" r="2.6"/></svg></div><div><h3>CRM Setup &amp; Support</h3><div class="price">From $149 · fixed quote first</div></div></div><p>CRM clean-up, configuration and workflows your team can actually use every day.</p><p class="more"><a class="textlink" href="https://evergreencollege.global" target="_blank" rel="noopener">Live preview ↗</a></p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="major" aria-label="Proof in numbers">
+  <div class="wrap">
+    <div class="statpanel">
+      <div>
+        <h2>Proof, not promises</h2>
+        <p class="sub">Counted from the live work shown on this page, not estimated.</p>
+      </div>
+      <div class="stat"><b>2019</b><div class="lab">building since</div><div class="cap">Freelance roots in 2019, company roles since — seven years in web development.</div></div>
+      <div class="stat"><b>6</b><div class="lab">live projects shown</div><div class="cap">Universities, a UK college, a consultancy and a UK service business — a sample, not the full list.</div></div>
+      <div class="stat"><b>$49</b><div class="lab">fixes start from</div><div class="cap">One fixed fee, agreed before I start. If I can’t fix it, you don’t pay for the fix attempt.</div></div>
+    </div>
+  </div>
+</section>
+<section class="major" aria-label="Why businesses hire Waqas">
+  <div class="wrap">
+    <div class="eyebrow-accent">Why businesses hire me</div>
+    <h2>Start small. Stay if it works</h2>
+    <p class="lead" style="font-size:16px;max-width:640px">How I work, in plain words — the same promises behind every project on this page.</p>
+    <div class="masonry">
+      <article class="mcard"><p>“Seven years in web development — building websites and web apps since 2019, from freelance work into company roles.”</p><div class="mfoot"><span class="avatar">W</span><div><div class="mname">Experience</div><div class="mmeta">Freelance since 2019 · Company work</div></div></div></article>
+      <article class="mcard"><p>“Live examples on this page are a sample, not the full list — open them and check my work yourself before you decide anything.”</p><div class="mfoot"><span class="avatar">W</span><div><div class="mname">Proof first</div><div class="mmeta">Real websites · Live today</div></div></div></article>
+      <article class="mcard"><p>“I fix existing sites, including ones built by someone else. I’ll tell you honestly whether it’s a quick fix or something bigger.”</p><div class="mfoot"><span class="avatar">W</span><div><div class="mname">Fixes</div><div class="mmeta">WordPress rescue · From $49</div></div></div></article>
+      <article class="mcard"><p>“One person, end to end: clear updates, no hand-offs. You always know what happens next, what it costs, and when you’ll see the result.”</p><div class="mfoot"><span class="avatar">W</span><div><div class="mname">How I work</div><div class="mmeta">Fixed price · Agreed first</div></div></div></article>
+      <article class="mcard"><p>“Not sure yet? Start with one small fix or one page. You risk very little, you see exactly how I work, and bigger work only happens after trust is earned.”</p><div class="mfoot"><span class="avatar">W</span><div><div class="mname">Start small</div><div class="mmeta">One fix first · No long contracts</div></div></div></article>
+      <article class="mcard"><p>“Fix guarantee: if I can’t fix it, you don’t pay for the fix attempt. Nothing goes live until you’re happy with it.”</p><div class="mfoot"><span class="avatar">W</span><div><div class="mname">Guarantee</div><div class="mmeta">See the result first · Then launch</div></div></div></article>
+      <article class="mcard"><p>“A tester’s eye for what breaks — product testing on test.io is why my fixes come checked properly, not just patched.”</p><div class="mfoot"><span class="avatar">W</span><div><div class="mname">Testing</div><div class="mmeta">AI integration · Product testing</div></div></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="major" id="guides" aria-label="Guides">
+  <div class="wrap">
+    <div class="eyebrow-accent">Guides</div>
+    <div class="sechead">
+      <div>
+        <h2>Step-by-step guides</h2>
+        <p class="lead" style="font-size:16px">Short, honest answers to the problems clients bring me — the free fix first where there is one.</p>
+      </div>
+      <a class="btn btn-outline" href="#faq">All guides →</a>
+    </div>
+    <div class="guides">
+      <a class="gcell" href="#faq"><h3>How much will a WordPress fix cost?</h3><p>Small fixes start from $49 as one fixed fee. Here is how the quote works and why there are no surprise bills.</p></a>
+      <a class="gcell" href="#faq"><h3>My website is broken — what happens first?</h3><p>Send the link and tell me what you see. I explain what’s wrong in plain words before any work starts.</p></a>
+      <a class="gcell" href="#faq"><h3>Can you work on a site built by someone else?</h3><p>Yes — most fix work starts exactly that way. Review first, fix without forcing a rebuild you don’t need.</p></a>
+      <a class="gcell" href="#faq"><h3>Adding AI features to an existing app</h3><p>Document processing, smart search and summaries inside your current system — no full rebuild required.</p></a>
+      <a class="gcell" href="#faq"><h3>PDF invoices and reports in one click</h3><p>Custom PDF generators for invoices, receipts, certificates and printable application forms.</p></a>
+      <a class="gcell" href="#contact"><h3>Free quote — tell me what your website needs</h3><p>One message is enough to start. I reply with a clear next step and a fixed price.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="major" id="faq" aria-label="Frequently asked questions">
+  <div class="wrap">
+    <div class="eyebrow-accent">FAQ</div>
+    <h2>Questions clients ask first</h2>
+    <div style="margin-top:26px;max-width:820px">
+      <details><summary>How much will it cost?</summary><p>You get a fixed quote before I start. Small WordPress fixes start from $49 as a single fixed fee; bigger builds are priced per scope. No hourly meter, no surprise bills — if the scope changes, we agree the new price first. And for fixes: if I can’t fix it, you don’t pay for the fix attempt.</p></details>
+      <details><summary>My website is broken. Can you fix it?</summary><p>Usually, yes. I fix WordPress errors, broken layouts, plugin conflicts, slow pages and checkout problems — including sites built by someone else. Send me the link and tell me what you see; I’ll tell you honestly whether it’s a quick fix or something bigger.</p></details>
+      <details><summary>My site was built by someone else. Can you still work on it?</summary><p>Yes — most of my fix work starts exactly that way. I’ll review what you have, explain what’s wrong in plain words, and fix it without forcing you into a rebuild you don’t need.</p></details>
+      <details><summary>Can you add AI features to my existing project?</summary><p>Yes. I integrate AI and LLM features into existing websites and apps — things like document processing, smart search and summaries — without rebuilding your whole system.</p></details>
+      <details><summary>How do we start?</summary><p>Fill the short form below (or email me) with your website link, what you need, and any deadline. I reply with a clear next step and a fixed price. If I’m not the right fit, I’ll say so honestly.</p></details>
+      <details><summary>What do you need from me?</summary><p>Very little: your website link or a short description of what you want, access details only when the work needs them, and your feedback when I show you the result. I handle the technical side.</p></details>
+    </div>
+  </div>
+</section>
+<section class="major" id="contact" aria-label="Hire Waqas">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--accent);font-weight:600">Hire me</div>
+    <div class="hirerow">
+      <div>
+        <h2>I also build websites and apps for clients</h2>
+        <p class="lead">Full-stack developer, from idea to launch: the website or app, the backend behind it, and the fixes that keep it running. Freelance since 2019, company roles since — PHP, Laravel, Django, React, Vue, SQL, REST APIs, WordPress and AI/LLM.</p>
+        <div class="tagrow" aria-label="Technology stack"><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">Django</span><span class="tag">React</span><span class="tag">Vue</span><span class="tag">SQL · MySQL</span><span class="tag">REST APIs</span><span class="tag">SaaS</span><span class="tag">WordPress</span><span class="tag">AI / LLM</span></div>
+      </div>
+      <div class="hirebtns">
+        <a class="btn btn-primary" href="#quoteForm">Hire me →</a>
+        <a class="btn btn-outline" href="mailto:waqasali670@gmail.com?subject=Website%20project%20enquiry">✉ Email me</a>
+      </div>
+    </div>
+
+    <div class="formpanel" id="quoteForm">
+      <h2 style="font-size:26px;margin:0">Tell me what your website needs</h2>
+      <p class="lead" style="font-size:15.5px;margin-top:10px">One message is enough to start. I reply with a clear next step and a fixed quote — and if I’m not the right fit, I’ll say so honestly.</p>
+      <form class="cform" action="https://formspree.io/f/xqpbkawg" method="POST">
+        <div class="frow">
+          <div><label for="f-name">Your name</label><input id="f-name" name="name" type="text" required autocomplete="name" placeholder="Jane Smith"></div>
+          <div><label for="f-email">Your email</label><input id="f-email" name="email" type="email" required autocomplete="email" placeholder="jane@company.com"></div>
+        </div>
+        <div class="frow">
+          <div><label for="f-need">What do you need?</label><select id="f-need" name="need"><option>Fix my website</option><option>New business website</option><option>Web app, SaaS or portal</option><option>AI feature for my app</option><option>PDF / document automation</option><option>CRM setup or help</option><option>Something else</option></select></div>
+          <div><label for="f-budget">Budget range</label><select id="f-budget" name="budget"><option>Not sure yet</option><option>Under $100</option><option>$100 – $300</option><option>$300 – $500</option><option>$500 – $1,000</option><option>$1,000+</option></select></div>
+        </div>
+        <div><label for="f-site">Your website link (optional)</label><input id="f-site" name="website" type="text" placeholder="yourwebsite.com — or leave blank"></div>
+        <div><label for="f-msg">Tell me about it</label><textarea id="f-msg" name="message" required placeholder="What’s wrong, or what do you want built? Any deadline?"></textarea></div>
+        <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="_subject" value="New enquiry — Waqas Portfolio">
+        <button class="btn btn-primary" type="submit" style="justify-content:center">Send — get my free quote</button>
+        <p class="formnote">Goes straight to my inbox. No spam, no mailing lists — I reply personally with a fixed quote.</p>
+      </form>
+      <div class="cta-row">
+        <button class="btn btn-outline" type="button" id="copyEmail">Copy my email</button>
+        <a class="btn btn-outline" href="https://github.com/wakas-ahmad" target="_blank" rel="noopener">GitHub profile</a>
+      </div>
+      <p class="formnote" id="copied" role="status" style="display:none;color:var(--accent);margin-top:12px">Copied ✓ — waqasali670@gmail.com</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footgrid">
+      <div class="footbrand">
+        <a class="logo" href="#top">Waqas Portfolio<span class="dot">.</span></a>
+        <p>I build and fix websites and web apps businesses rely on.</p>
+        <div class="loc">Lahore, Pakistan (PKT, UTC+5) — overlaps UK/EU mornings and US East evenings.</div>
+      </div>
+      <div><div class="foot-title">Services</div><ul><li><a href="#services">Web apps &amp; SaaS</a></li><li><a href="#services">WordPress fixes</a></li><li><a href="#services">Business websites</a></li><li><a href="#services">AI, PDF &amp; CRM</a></li></ul></div>
+      <div><div class="foot-title">Hire me</div><ul><li><a href="#contact">Get a free quote</a></li><li><a href="#work">Live work</a></li><li><a href="#guides">Guides</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+      <div>
+        <a class="emailpill" href="mailto:waqasali670@gmail.com">✉ waqasali670@gmail.com</a>
+        <div class="iconrow">
+          <a class="iconbtn" href="https://github.com/wakas-ahmad" target="_blank" rel="noopener" aria-label="GitHub">GH</a>
+          <a class="iconbtn" href="mailto:waqasali670@gmail.com" aria-label="Email">✉</a>
+        </div>
+      </div>
+    </div>
+    <div class="bottombar">
+      <span>© <span id="yr">2026</span> Waqas Portfolio</span>
+      <a href="#guides">Guides</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Free quote</a>
+      <span class="avail"><i></i>Available for new projects</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var h=document.getElementById('siteHeader');
+  function onScroll(){ if(window.scrollY>10){h.classList.add('scrolled');}else{h.classList.remove('scrolled');} }
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  var b=document.getElementById('burger'),m=document.getElementById('mobileMenu');
+  if(b&&m){b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.remove('open');b.setAttribute('aria-expanded','false');}});}
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduce){
+    document.querySelectorAll('[data-crossfade]').forEach(function(el,i){
+      setInterval(function(){ el.classList.toggle('swap'); }, 4200 + i*700);
+    });
+  }
+  var c=document.getElementById('copyEmail'),msg=document.getElementById('copied');
+  if(c){c.addEventListener('click',function(){function done(){if(msg)msg.style.display='block';} if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText('waqasali670@gmail.com').then(done).catch(done);}else{done();}});}
+  var y=document.getElementById('yr'); if(y)y.textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
