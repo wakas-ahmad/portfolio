@@ -581,12 +581,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         </div>
       </div>
       <div class="mailrow">
-        <a class="btn btn-ghost" href="mailto:waqasali670@gmail.com?subject=Website%20project%20enquiry&body=Hi%20Waqas%2C%0A%0AMy%20website%3A%20%0AWhat%20I%20need%3A%20%0AMy%20deadline%3A%20%0A%0AThanks">Prefer email? Write to me</a>
+        <a class="btn btn-ghost" href="mailto:waqasahmad4659@gmail.com?subject=Website%20project%20enquiry&body=Hi%20Waqas%2C%0A%0AMy%20website%3A%20%0AWhat%20I%20need%3A%20%0AMy%20deadline%3A%20%0A%0AThanks">Prefer email? Write to me</a>
         <button class="copybtn" id="copyEmail" type="button">Copy my email</button>
         <a class="btn btn-ghost" href="https://github.com/wakas-ahmad" target="_blank" rel="noopener">GitHub profile</a>
         <span id="copied" style="color:#a3b184;font-weight:700;display:none">Copied ✓</span>
       </div>
-      <p style="margin-top:16px;color:var(--muted);font-size:.95rem">waqasali670@gmail.com</p>
+      <p style="margin-top:16px;color:var(--muted);font-size:.95rem">waqasahmad4659@gmail.com</p>
       <p style="margin-top:8px;color:var(--muted);font-size:.92rem">Based in Lahore, Pakistan (PKT, UTC+5) — my working day overlaps UK/EU mornings and US East evenings.</p>
     </div>
   </div>
@@ -625,10 +625,10 @@ var burger=document.getElementById('burger'),links=document.getElementById('navl
 burger.addEventListener('click',function(){var open=links.classList.toggle('open');burger.setAttribute('aria-expanded',open);});
 links.addEventListener('click',function(e){if(e.target.tagName==='A'){links.classList.remove('open');burger.setAttribute('aria-expanded','false');}});
 var cf=document.getElementById('contactForm');
-if(cf){cf.addEventListener('submit',function(e){e.preventDefault();var btn=document.getElementById('sendBtn'),st=document.getElementById('formStatus');btn.disabled=true;btn.textContent='Sending…';st.className='formstatus';fetch(cf.action,{method:'POST',body:new FormData(cf),headers:{'Accept':'application/json'}}).then(function(r){if(r.ok){cf.reset();st.textContent='Sent ✓ — thank you. I\'ll reply with a fixed quote.';st.className='formstatus ok';btn.textContent='Sent ✓';}else{throw new Error('bad');}}).catch(function(){st.textContent='Something went wrong — please email me at waqasali670@gmail.com instead.';st.className='formstatus err';btn.disabled=false;btn.textContent='Send — get my free quote';});});}
+if(cf){cf.addEventListener('submit',function(e){e.preventDefault();var btn=document.getElementById('sendBtn'),st=document.getElementById('formStatus');btn.disabled=true;btn.textContent='Sending…';st.className='formstatus';fetch(cf.action,{method:'POST',body:new FormData(cf),headers:{'Accept':'application/json'}}).then(function(r){if(r.ok){cf.reset();st.textContent='Sent ✓ — thank you. I\'ll reply with a fixed quote.';st.className='formstatus ok';btn.textContent='Sent ✓';}else{throw new Error('bad');}}).catch(function(){st.textContent='Something went wrong — please email me at waqasahmad4659@gmail.com instead.';st.className='formstatus err';btn.disabled=false;btn.textContent='Send — get my free quote';});});}
 document.getElementById('copyEmail').addEventListener('click',function(){
   var done=function(){var el=document.getElementById('copied');el.style.display='block';setTimeout(function(){el.style.display='none';},4000);};
-  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText('waqasali670@gmail.com').then(done).catch(done);}else{done();}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText('waqasahmad4659@gmail.com').then(done).catch(done);}else{done();}
 });
 var lb=document.getElementById('lightbox'),lbImg=document.getElementById('lbImg'),lbTitle=document.getElementById('lbTitle'),lbCount=document.getElementById('lbCount'),lbLive=document.getElementById('lbLive'),lbThumbs=document.getElementById('lbThumbs');
 var GALLERIES={
